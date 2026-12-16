@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leonardo Defaz | Desarrollador Web Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo">
+        <span class="logo-bracket">&lt;/&gt;</span> Leonardo Defaz
+      </a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+          <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+          <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+          <li><a href="#trayectoria" class="nav-link">Trayectoria</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+      <a href="#contacto" class="btn btn-primary nav-cta">Hablemos</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-greeting">Hola, soy</p>
+          <h1 class="hero-title">Leonardo Defaz</h1>
+          <h2 class="hero-subtitle">Desarrollador Web Full Stack</h2>
+          <p class="hero-description">
+            Me especializo en desarrollo web moderno y bases de datos relacionales y no relacionales.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">Ver Proyectos &rarr;</a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="hero-image-box">
+            <img src="./images/yo1.jpeg" alt="Foto de Leonardo Defaz" class="hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="about section">
+      <div class="container">
+        <h2 class="section-title">Sobre Mí</h2>
+        <div class="about-grid">
+          <div class="about-image-box">
+            <!-- Reemplaza la ruta con tu foto secundaria -->
+            <img src="./images/yo.jpeg" alt="Leonardo Defaz" class="about-img">
+          </div>
+
+          <div class="about-text">
+            <p>
+              Hola, soy Leonardo Defaz y me he encargado de estudiar distintas tecnologías con el fin de desenvolverme de manera competente como desarrollador fullstack. Actualmente curso el 4to semestre de Desarrollo de Software en la Escuela Politécnica Nacional (EPN).
+            </p>
+            <p>
+              Además del código, entreno grappling, Jiu-Jitsu Brasileño (BJJ) y artes marciales mixtas, disciplinas que refuerzan mi enfoque estratégico, constancia y resolución de problemas bajo presión.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">📍</span>
+              <p>Quito, Ecuador</p>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🎓</span>
+              <p>Desarrollo de Software – EPN (4to Semestre)</p>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">💻</span>
+              <p>Abierto a proyectos y oportunidades remotas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="skills section">
+      <div class="container">
+        <h2 class="section-title">Mis Habilidades</h2>
+        <div class="skills-grid">
+          <div class="skill-card"><span class="skill-badge">HTML</span></div>
+          <div class="skill-card"><span class="skill-badge">CSS</span></div>
+          <div class="skill-card"><span class="skill-badge">JavaScript</span></div>
+          <div class="skill-card"><span class="skill-badge">React</span></div>
+          <div class="skill-card"><span class="skill-badge">Next.js</span></div>
+          <div class="skill-card"><span class="skill-badge">TypeScript</span></div>
+          <div class="skill-card"><span class="skill-badge">Node.js</span></div>
+          <div class="skill-card"><span class="skill-badge">npm</span></div>
+          <div class="skill-card"><span class="skill-badge">Python</span></div>
+          <div class="skill-card"><span class="skill-badge">Java</span></div>
+          <div class="skill-card"><span class="skill-badge">PostgreSQL</span></div>
+          <div class="skill-card"><span class="skill-badge">MongoDB</span></div>
+          <div class="skill-card"><span class="skill-badge">Supabase</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="projects section">
+      <div class="container">
+        <h2 class="section-title">Proyectos Destacados</h2>
+        <div class="projects-grid">
+          <!-- Proyecto 1: TVA -->
+          <article class="project-card">
+            <div class="project-img-box">
+              <img src="./images/TVA.png" alt="Vista previa de TVA Website" class="project-img">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Team Vivas Academy (TVA)</h3>
+              <p class="project-desc">
+                Aplicación web full-stack para academia de artes marciales con gestión de datos y diseño moderno.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/leodefaz367/TVA_Website.git" target="_blank" rel="noopener" class="project-link">Código Fuente</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: Freelance Calc -->
+          <article class="project-card">
+            <div class="project-img-box">
+              <img src="./images/FreeCalc.png" alt="Vista previa de Freelance Calc" class="project-img">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Freelance Calc</h3>
+              <p class="project-desc">
+                Herramienta web para el cálculo de tarifas y presupuestos freelance, enfocada en usabilidad y precisión.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/leodefaz367/FreeCalc.git" target="_blank" rel="noopener" class="project-link">Código Fuente</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria" class="experience section">
+      <div class="container">
+        <h2 class="section-title">Trayectoria Académica</h2>
+        <div class="experience-grid">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Estudiante de Desarrollo de Software</h3>
+                <p class="timeline-meta">Escuela Politécnica Nacional (EPN) &bull; 2024 – Presente (4to de 5 semestres)</p>
+              </div>
+              <ul class="timeline-details">
+                <li>Formación en arquitectura de software, bases de datos relacionales/no relacionales y desarrollo web full-stack.</li>
+                <li>Desarrollo práctico de aplicaciones reales como <strong>TVA_Website</strong> y <strong>Freelance Calc</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="school-badges">
+            <div class="badge-item">
+              <img src="./images/EPN.png" alt="Escudo de la Escuela Politécnica Nacional" class="badge-img">
+              <span class="badge-caption">Escuela Politécnica Nacional</span>
+            </div>
+            <div class="badge-item">
+              <img src="./images/ESFOT.webp" alt="Escudo de la Facultad de Ingeniería de Sistemas" class="badge-img">
+              <span class="badge-caption">Facultad de Ingeniería de Sistemas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACTO / FOOTER -->
+  <footer id="contacto" class="footer section">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <h2 class="section-title">Contacto</h2>
+        <p class="footer-name">Leonardo Defaz</p>
+        <p class="footer-tagline">¿Tienes un proyecto o consulta? Escríbeme</p>
+      </div>
+
+      <div class="contact-links">
+        <a href="https://wa.me/+593998218357" target="_blank" rel="noopener" class="contact-item" aria-label="WhatsApp">
+          <img src="./images/whatssapp.png" alt="Contacto Whatssapp">
+          <span class="contact-label">WhatsApp</span>
+        </a>
+
+        <a href="https://www.instagram.com/leodefaz_ec/" target="_blank" rel="noopener" class="contact-item" aria-label="Instagram">
+          <img src="./images/instagram.png" alt="Contacto Instagram">
+          <span class="contact-label">Instagram</span>
+        </a>
+
+        <a href="https://github.com/leodefaz367" target="_blank" rel="noopener" class="contact-item" aria-label="GitHub">
+          <img src="./images/github.png" alt="Github">
+          <span class="contact-label">GitHub</span>
+        </a>
+
+        <a class="contact-item" aria-label="Correo electrónico">
+          <img src="./images/gmail.png" alt="Contacto Gmail">
+          <span class="contact-label">Correo: leodefaz367@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

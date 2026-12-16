@@ -1,0 +1,564 @@
+/* =========================================
+   MODELO DE CAJAS Y VARIABLES (MOBILE-FIRST)
+   ========================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-main: #060913;
+  --bg-card: #0c1222;
+  --bg-card-hover: #111a30;
+  --blue-primary: #1d4ed8;
+  --blue-light: #3b82f6;
+  --blue-glow: rgba(59, 130, 246, 0.25);
+  --red-accent: #ef4444;
+  --red-glow: rgba(239, 68, 68, 0.35);
+  --wine: #722f37;
+  --wine-light: #8c3a45;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border-subtle: rgba(59, 130, 246, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 3.5rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.section-title {
+  font-size: 1.75rem;
+  margin-bottom: 1.75rem;
+  color: var(--text-main);
+  border-left: 3px solid var(--red-accent);
+  padding-left: 0.75rem;
+}
+
+/* =========================================
+   BOTONES
+   ========================================= */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--blue-light);
+  color: #ffffff;
+  border: 1px solid var(--blue-light);
+}
+
+.btn-primary:hover {
+  background-color: var(--blue-primary);
+  border-color: var(--blue-primary);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.btn-outline:hover {
+  border-color: var(--red-accent);
+}
+
+/* =========================================
+   HEADER & NAVEGACIÓN (MOBILE)
+   ========================================= */
+.header {
+  background-color: rgba(6, 9, 19, 0.95);
+  border-bottom: 1px solid var(--border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 1rem 0;
+}
+
+.nav-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.logo-bracket {
+  color: var(--red-accent);
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--blue-light);
+}
+
+.nav-cta {
+  padding: 0.5rem 1.1rem;
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   HERO SECTION (MOBILE)
+   ========================================= */
+.hero-container {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-greeting {
+  color: var(--blue-light);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.hero-title {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: var(--blue-light);
+  margin-bottom: 1rem;
+}
+
+.hero-description {
+  color: var(--text-muted);
+  margin-bottom: 1.75rem;
+  max-width: 540px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hero-image-box {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, var(--wine), var(--wine-light));
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+}
+
+/* =========================================
+   SOBRE MÍ (MOBILE)
+   ========================================= */
+.about-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.about-image-box {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--wine);
+}
+
+.about-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-text p {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: var(--bg-card);
+  padding: 1.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   HABILIDADES (MOBILE)
+   ========================================= */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.skill-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 1.25rem 1rem;
+  text-align: center;
+  font-weight: 600;
+  transition: border-color 0.2s ease;
+}
+
+.skill-card:hover {
+  border-color: var(--red-accent);
+}
+
+/* =========================================
+   PROYECTOS (MOBILE)
+   ========================================= */
+.projects-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.project-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease;
+}
+
+.project-card:hover {
+  border-color: var(--blue-light);
+}
+
+.project-img-box {
+  height: 180px;
+  background-color: #090e1a;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.project-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.project-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--blue-light);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.project-link:hover {
+  color: var(--red-accent);
+  border-bottom-color: var(--red-accent);
+}
+
+/* =========================================
+   TRAYECTORIA (MOBILE)
+   ========================================= */
+.experience-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline {
+  padding-left: 0;
+}
+
+.timeline-item {
+  padding: 0;
+}
+
+.school-badges {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.badge-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.badge-img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  padding: 10px;
+  border-radius: 5%;
+  background-color: white;
+}
+
+.badge-caption {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  max-width: 130px;
+}
+
+.timeline-role {
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-meta {
+  font-size: 0.9rem;
+  color: var(--blue-light);
+  margin-bottom: 1rem;
+}
+
+.timeline-details {
+  list-style: disc;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.timeline-details li {
+  margin-bottom: 0.5rem;
+}
+
+/* =========================================
+   FOOTER / CONTACTO (MOBILE)
+   ========================================= */
+.footer {
+  border-bottom: none;
+  background-color: #04060d;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.footer-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.footer-tagline {
+  color: var(--text-muted);
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.65rem;
+  background-color: var(--bg-card);
+  padding: 1.25rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  text-align: center;
+  transition: border-color 0.2s ease;
+}
+
+.contact-item:hover {
+  border-color: var(--wine-light);
+}
+
+.contact-item img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  padding: 6px;
+  border-radius: 50%;
+  background-color: var(--bg-main);
+  border: 2px solid var(--wine);
+}
+
+.contact-icon {
+  font-size: 1.25rem;
+}
+
+.contact-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   MEDIA QUERIES (>= 768px - TABLET / DESKTOP)
+   ========================================= */
+@media (min-width: 768px) {
+  .nav-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-container {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-actions {
+    flex-direction: row;
+  }
+
+  .hero-image-box {
+    width: 280px;
+    height: 280px;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 180px 1fr 1fr;
+    align-items: start;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .experience-grid {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+  }
+
+  .timeline {
+    flex: 1;
+  }
+
+  .school-badges {
+    gap: 1.5rem;
+  }
+
+  .badge-img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .contact-links {
+    grid-template-columns: repeat(4, 1fr);
+    flex: 1;
+    max-width: 620px;
+  }
+}
